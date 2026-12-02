@@ -194,16 +194,16 @@ export class RocketLeague {
         this.resetAutoDisconnectTimer(false);
       });
 
-      await new Promise<void>((resolve) => {
+            await new Promise<void>((resolve) => {
         this.socket!.addEventListener("open", async () => {
           this.resetAutoDisconnectTimer();
           this.requestId = 1;
           resolve();
         });
       });
-
+    })().finally(() => {
       this.currentActivationPromise = null;
-    })();
+    });
     return this.currentActivationPromise;
   }
 
