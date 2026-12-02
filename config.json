@@ -1,3 +1,5 @@
 {
-    "password":"Rocketleague"
+    "password":"Rocketleague",
+  "port": 3000,
+  "rlVersion": {}
 }
